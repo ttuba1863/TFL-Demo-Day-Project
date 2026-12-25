@@ -1,215 +1,105 @@
-/*.first-color { 
-	background: #001E26; 
-}
-.second-color { 
-	background: #517667; 
-}
-.third-color { 
-	background: #F4D58D; 
-}
-.fourth-color { 
-	background: #EA9942; 
-}
-.fifth-color{
-    background-color: #BF2304;
-}
-.sixth-color{
-    background-color: #8D0801;
-}
-.seventh-color{
-    background-color: #520905;
-} */
 
-
-body{
-
-    background-color: #f5ebdb; 
-    
+.anta-regular {
+    font-family: "Anta", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
-.subtitles{    
-    text-align:left;
-    color: black;
-    margin-left:20px;
-    margin-bottom: 50px;
-    font-family: "DM Sans";
+
+.button1 {
+    font-family: "Anta", sans-serif;
+    background-color: rgb(53, 109, 75);
+    color: #E5D9F2;
+    border-radius: 10px;
+}
+
+.navbar {
+    font-family: "Anta", sans-serif;
+    background-color: #79b475;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    font-family: "Anta", sans-serif;
+    color: white;
+}
+
+.nav-link:hover {
+    font-family: "Anta", sans-serif;
     font-weight: bold;
+    border: 2px solid rgb(76, 122, 76);
+    background-color: #E5D9F2;
+    color: #56a953;
 }
 
-
-
-.navbar{
-    background-color: #e8d1a7;
-    text-transform: uppercase; 
-    padding-left: 10px;
-    font-family: "DM Sans";
-    z-index: 1000;
-    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
-}  
-.navbar-brand{
-    
-    font-weight: bold;
-}
-.navbar-nav{
-    margin-left: auto;
-    margin-right:auto;
-}
-.nav-link:hover{
-    font-weight: bold;
-    border: 2px solid  #F4D58D; 
-    background-color: #e0a06b;
-}
-
-
-header{
-    height: 400px;
+header {
+    font-family: "Anta", sans-serif;
+    height: 600px;
     width: 100%;
-    background-image: 
-    linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),url("images/home/journalbanner.jpg");
+    background-image: url("https://www.fsg.org/wp-content/uploads/2021/08/arms2.jpg");
     background-size: cover;
-    background-position: top;
+    background-position: center;
     text-align: center;
-    color: white;
-    text-shadow: 2px 2px 5px black;
-    font-family: "DM Sans" ;
-}
-
-h1 {
-    font-family: 'Gloock', sans-serif;
-}
-
-.start-kit-section .card{
-    font-family: "DM Sans";
-}
-
-.start-kit-section h5{
-    font-weight: bold;
-}
-
-.start-kit-section{
-    margin-bottom: -60px;
-}
-
-.start-kit-section img{
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-}
-
-.features-section .card-img {
-  height: 450px;    
-  object-fit: cover; 
-}
-
-.features-section .row {
-  margin-left: 10px;
-  margin-right: 10px;
-  margin-bottom: -50px;
-}
-
-.service-item .card-img {
-    height: 450px;   
-    object-fit: cover; 
-}
-.card:hover {
-    transform: scale(1.05); 
-    transition: .7s; 
-    transition-timing-function: ease-out;
-    transition-timing-function: cubic-bezier(0, 0, 0.58, 1);
-    
-}
-.features-section .card-img-overlay{
     display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    text-shadow: 2px 2px 10px rgb(56, 56, 56);
-    color: white;
-}
-
-.service-item .card{
-    border: 3px solid rgb(146, 104, 53);
-    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6))
-}
-
-.card-img-holiday{
-    object-fit: cover;
-    height: 450px;    
-}
-
-.benefits-section{
-    font-family: "DM Sans";
-}
-
-.benefits-section img{
-    width: 100%;
-    height: 450px;
-    object-fit: cover;
-    color: white;
-}
-
-.btn-dark:hover{
-    transform: scale(1.05); 
-    transition: .7s;
-    transition-timing-function: ease;
-}
-
-.blog-banner{
-    background-image: url("images/blogs/blogheader.jpg");
-    font-family: "DM Sans";
-}
-
-.blog-banner .blog-box{
-    height: 450px;
-}
-
-.blog-banner h2{
-    font-weight: bold;
-    margin-bottom: 3px;
-}
-
-.blog-box{
-    backdrop-filter: blur(5px);
-    background-color: rgba(254, 239, 225, 0.9);
-    display: flex;
-    flex-direction: column;
     justify-content: center;
+    align-items: center;
 }
 
-.benefits-box{
-    background-color: aliceblue;
-    filter: drop-shadow(5px 10px 4px rgba(128,128,128, 0.6));
-    
+.special-text {
+    font-family: "Anta", sans-serif;
+    background-color: rgb(84, 118, 97);
+    color: white;
+    opacity: 75%;
+    padding: 15px;
 }
 
-.benefits-card{
-    filter: drop-shadow(5px 5px 8px rgba(30, 30, 30, 0.6));
-}
-
-.contacts-section{
-    margin-top: 50px;
+.services-section-container {
+    font-family: "Anta", sans-serif;
     text-align: center;
-    background-color: #e8d1a7;
-    font-family: "DM Sans";
+    padding: 40px;
+    background-color: #3c7659;
+    color: aliceblue;
+    font-size: 18px;
 }
 
-.contacts-section h2{
-    font-weight: bold;
+.container-fluid {
+    color: #E5D9F2;
+    font-family: "Anta", sans-serif;
+    text-align: center;
+    padding: 40px;
+    background-color: #3c7659;
 }
 
-.lacquer-regular {
-  font-family: "Lacquer", system-ui;
-  font-weight: 400;
-  font-style: normal;
+#my-container {
+    padding: 20px;
 }
 
-.gloock-regular {
-  font-family: "Gloock", serif;
-  font-weight: 400;
-  font-style: normal;
+#my-container .row {
+    row-gap: 25px;
 }
 
-footer{
-    font-family: "DM Sans";
-    background-color: #e8d1a7;
-    color: black;
+#my-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0;
+    transition: 0.7s;
 }
- 
+
+.desc {
+    background-color: #349156;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    #my-container img {
+        width: 100%;
+    }
+}
+
+.contact-section{
+    font-family: "Anta", sans-serif;
+    background-color: #609c71;
+    color: aliceblue;
+}
+
