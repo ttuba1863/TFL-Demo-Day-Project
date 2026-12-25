@@ -1,0 +1,717 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Page | Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/dm-sans" rel="stylesheet">
+    <link rel="stylesheet" href="products.css">
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Lacquer&display=swap" rel="stylesheet">
+
+    <style>
+        html, body {
+            min-height: 100%;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1 0 auto;
+        }
+
+        footer {
+            width: 100%;
+            margin-top: auto;
+            flex-shrink: 0;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand gloock-regular" href="./index.html">Common Page</a>
+        <div class="collapse navbar-collapse flex-grow-0" id="navbarSupportedContent">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="./about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="./benefits.html">Benefits</a></li>
+                <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="./Blogs.html">Blogs</a></li>
+    
+                    <button class="addtocartbutton cart-nav-button" id="cartButton" type="button">
+                        Cart <span id="cartCount">0</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="shop-hero">
+    <div class="container">
+        <p class="hero-label">THE COMMON PAGE COLLECTION</p>
+        <h1 class="specialfont">Little things for<br>your everyday.</h1>
+        <p>Find your next favorite journal, pen, sticker, and everything in between.</p>
+        <a href="#shop" class="hero-button">Explore the collection</a>
+    </div>
+</header>
+
+<main>
+    <section class="shop-section container" id="shop">
+        <div class="section-heading">
+            <p class="section-label">MADE FOR YOUR DESK</p>
+            <h2>Shop the collection</h2>
+            <p>Thoughtful stationery to make every page a little more special.</p>
+        </div>
+
+        <input type="radio" name="category" id="filter-all" checked>
+        <input type="radio" name="category" id="filter-journals">
+        <input type="radio" name="category" id="filter-pens">
+        <input type="radio" name="category" id="filter-stickers">
+        <input type="radio" name="category" id="filter-washi">
+        <input type="radio" name="category" id="filter-kits">
+
+        <div class="filter-buttons">
+            <label for="filter-all">All products</label>
+            <label for="filter-journals">Journals</label>
+            <label for="filter-pens">Pens</label>
+            <label for="filter-stickers">Stickers</label>
+            <label for="filter-washi">Washi tape</label>
+            <label for="filter-kits">Starter Kits</label>
+        </div>
+
+        <div class="row g-4 product-grid">
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item journals">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="journal1" id="journal1-1" checked>
+                            <input type="radio" name="journal1" id="journal1-2">
+                            <input type="radio" name="journal1" id="journal1-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/journal-cream.jpg" alt="Cream everyday journal">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/journal-blue-cream.jpg" alt="Blue and cream journal">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/journal-tan.jpg" alt="Tan journal">
+                            </div>
+
+                            <label for="journal1-3" class="arrow previous">‹</label>
+                            <label for="journal1-2" class="arrow next next-one">›</label>
+                            <label for="journal1-1" class="arrow next next-two">›</label>
+                            <label for="journal1-2" class="arrow previous previous-two">‹</label>
+                            <label for="journal1-3" class="arrow next next-three">›</label>
+                            <label for="journal1-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="journal1-1"></label>
+                                <label for="journal1-2"></label>
+                                <label for="journal1-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">JOURNALS</p>
+                        <h3>Everyday Journal</h3>
+                        <p>A simple place for thoughts, plans, and everyday memories.</p>
+                        <h5>$18.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A classic everyday journal with plenty of space for writing, planning, and collecting your thoughts.</p>
+                            <p><strong>Category:</strong> Journals</p>
+                            <p><strong>Price:</strong> $18.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item journals">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="journal2" id="journal2-1" checked>
+                            <input type="radio" name="journal2" id="journal2-2">
+                            <input type="radio" name="journal2" id="journal2-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/journal-sage.jpg" alt="Sage linen notebook">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/journal-tan.jpg" alt="Tan linen notebook">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/journal-cream.jpg" alt="Cream linen notebook">
+                            </div>
+
+                            <label for="journal2-3" class="arrow previous">‹</label>
+                            <label for="journal2-2" class="arrow next next-one">›</label>
+                            <label for="journal2-1" class="arrow next next-two">›</label>
+                            <label for="journal2-2" class="arrow previous previous-two">‹</label>
+                            <label for="journal2-3" class="arrow next next-three">›</label>
+                            <label for="journal2-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="journal2-1"></label>
+                                <label for="journal2-2"></label>
+                                <label for="journal2-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">JOURNALS</p>
+                        <h3>Linen Notebook</h3>
+                        <p>A soft, minimal notebook for notes, lists, and ideas.</p>
+                        <h5>$14.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A versatile notebook for school notes, journaling, and creative projects.</p>
+                            <p><strong>Category:</strong> Journals</p>
+                            <p><strong>Price:</strong> $14.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item pens">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="pens1" id="pens1-1" checked>
+                            <input type="radio" name="pens1" id="pens1-2">
+                            <input type="radio" name="pens1" id="pens1-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/pastel-pens.jpg" alt="Pastel gel pens">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/clear-pens.jpg" alt="Clear gel pens">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/pastel-pencils.jpg" alt="Pastel pencils">
+                            </div>
+
+                            <label for="pens1-3" class="arrow previous">‹</label>
+                            <label for="pens1-2" class="arrow next next-one">›</label>
+                            <label for="pens1-1" class="arrow next next-two">›</label>
+                            <label for="pens1-2" class="arrow previous previous-two">‹</label>
+                            <label for="pens1-3" class="arrow next next-three">›</label>
+                            <label for="pens1-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="pens1-1"></label>
+                                <label for="pens1-2"></label>
+                                <label for="pens1-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">PENS &amp; PENCILS</p>
+                        <h3>Pastel Gel Pens</h3>
+                        <p>Smooth-writing pens in a collection of soft pastel colors.</p>
+                        <h5>$8.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A colorful pen set for notes, planners, and everyday writing.</p>
+                            <p><strong>Category:</strong> Pens</p>
+                            <p><strong>Price:</strong> $8.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item pens">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="pens2" id="pens2-1" checked>
+                            <input type="radio" name="pens2" id="pens2-2">
+                            <input type="radio" name="pens2" id="pens2-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/pastel-highlighters.jpg" alt="Pastel highlighters">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/pastel-pens.jpg" alt="Pastel pens">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/clear-pens.jpg" alt="Clear pens">
+                            </div>
+
+                            <label for="pens2-3" class="arrow previous">‹</label>
+                            <label for="pens2-2" class="arrow next next-one">›</label>
+                            <label for="pens2-1" class="arrow next next-two">›</label>
+                            <label for="pens2-2" class="arrow previous previous-two">‹</label>
+                            <label for="pens2-3" class="arrow next next-three">›</label>
+                            <label for="pens2-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="pens2-1"></label>
+                                <label for="pens2-2"></label>
+                                <label for="pens2-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">PENS &amp; PENCILS</p>
+                        <h3>Pastel Highlighters</h3>
+                        <p>Soft shades that make studying and organizing more fun.</p>
+                        <h5>$6.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A pastel highlighter set for notes, textbooks, and planners.</p>
+                            <p><strong>Category:</strong> Pens</p>
+                            <p><strong>Price:</strong> $6.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item stickers">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="stickers1" id="stickers1-1" checked>
+                            <input type="radio" name="stickers1" id="stickers1-2">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/sticker.jpg" alt="Botanical stickers">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/sticker2.jpg" alt="Pastel decorative stickers">
+                            </div>
+
+                            <label for="stickers1-2" class="arrow previous">‹</label>
+                            <label for="stickers1-2" class="arrow next next-one">›</label>
+                            <label for="stickers1-1" class="arrow previous previous-two">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="stickers1-1"></label>
+                                <label for="stickers1-2"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">STICKERS</p>
+                        <h3>Cute Sticker Collection</h3>
+                        <p>Little decorative details for journals, planners, and notebooks.</p>
+                        <h5>$5.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A collection of decorative stickers to personalize your stationery.</p>
+                            <p><strong>Category:</strong> Stickers</p>
+                            <p><strong>Price:</strong> $5.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item washi">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="washi1" id="washi1-1" checked>
+                            <input type="radio" name="washi1" id="washi1-2">
+                            <input type="radio" name="washi1" id="washi1-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/washi-gray.jpg" alt="Gray washi tape">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/washi-pink-gingham.jpg" alt="Pink gingham washi tape">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/washi-blue-green.jpg" alt="Blue and green washi tape">
+                            </div>
+
+                            <label for="washi1-3" class="arrow previous">‹</label>
+                            <label for="washi1-2" class="arrow next next-one">›</label>
+                            <label for="washi1-1" class="arrow next next-two">›</label>
+                            <label for="washi1-2" class="arrow previous previous-two">‹</label>
+                            <label for="washi1-3" class="arrow next next-three">›</label>
+                            <label for="washi1-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="washi1-1"></label>
+                                <label for="washi1-2"></label>
+                                <label for="washi1-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">WASHI TAPE</p>
+                        <h3>Decorative Washi Tape</h3>
+                        <p>Pretty patterns for decorating pages, notes, and planners.</p>
+                        <h5>$4.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>Decorative tape for adding color and patterns to your stationery.</p>
+                            <p><strong>Category:</strong> Washi Tape</p>
+                            <p><strong>Price:</strong> $4.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item washi">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <div class="image-slides">
+                            <input type="radio" name="washi2" id="washi2-1" checked>
+                            <input type="radio" name="washi2" id="washi2-2">
+                            <input type="radio" name="washi2" id="washi2-3">
+
+                            <div class="slide slide-one">
+                                <img src="images/products/washi-floral-set.jpg" alt="Floral washi tape set">
+                            </div>
+                            <div class="slide slide-two">
+                                <img src="images/products/washi-pink-gingham.jpg" alt="Pink patterned washi tape">
+                            </div>
+                            <div class="slide slide-three">
+                                <img src="images/products/washi-blue-green.jpg" alt="Blue and green patterned washi tape">
+                            </div>
+
+                            <label for="washi2-3" class="arrow previous">‹</label>
+                            <label for="washi2-2" class="arrow next next-one">›</label>
+                            <label for="washi2-1" class="arrow next next-two">›</label>
+                            <label for="washi2-2" class="arrow previous previous-two">‹</label>
+                            <label for="washi2-3" class="arrow next next-three">›</label>
+                            <label for="washi2-2" class="arrow previous previous-three">‹</label>
+
+                            <div class="slide-dots">
+                                <label for="washi2-1"></label>
+                                <label for="washi2-2"></label>
+                                <label for="washi2-3"></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">WASHI TAPE</p>
+                        <h3>Floral Washi Set</h3>
+                        <p>A coordinated collection of floral and patterned tapes.</p>
+                        <h5>$7.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>A decorative tape set for journaling, scrapbooking, and crafts.</p>
+                            <p><strong>Category:</strong> Washi Tape</p>
+                            <p><strong>Price:</strong> $7.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4 product-item kits">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="images/products/starterkit.jpeg" alt="Starter kit">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">STARTER KITS</p>
+                        <h3>Journaling Starter Kit</h3>
+                        <p>Still lost? Here's everything you need to start journaling, planning, and relaxing.</p>
+                        <h5>$24.99</h5>
+                        <button class="add-product-button" type="button">Add to Cart</button>
+                        <details class="product-details">
+                            <summary>View product details</summary>
+                            <p>Includes a curated linen journal, pastel pens, highlighters, washi tape, and a small sticker pack.</p>
+                            <p><strong>Category:</strong> Starter Kits</p>
+                            <p><strong>Price:</strong> $24.99</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="kit-section">
+        <div class="container kit-content">
+            <div>
+                <p class="section-label">A LITTLE BIT OF EVERYTHING</p>
+                <h2>Create your own<br>stationery routine.</h2>
+                <p>Mix your favorite journals, pens, stickers, and tapes to make your desk feel like yours.</p>
+                <a href="#shop" class="dark-button">Explore stationery</a>
+            </div>
+            <div class="kit-decoration">
+                <span>✿</span>
+                <span>✎</span>
+                <span>♡</span>
+                <span>✧</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <p class="section-label">LETTERS FROM COMMON PAGE</p>
+            <h2>A little note in your inbox.</h2>
+            <p>Get updates about new stationery, collections, and creative inspiration.</p>
+            <form action="#" method="get">
+                <input type="email" placeholder="Your email address" aria-label="Your email address">
+               
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="border border-5 border-rounded py-5" style="border-color: #cb9738 !important;">
+    <div class="container">
+        <div class="row d-flex align-items-center">
+            <div class="col-lg-6 text-center">
+                <h5>Subscribe For Updates!</h5>
+                <p><em>Stay updated on coupons, sales, new arrivals and more! Free to sign up. Easy to unsubscribe.</em></p>
+            </div>
+
+            <div class="col-lg-6">
+                <form class="d-flex gap-3">
+                    <label for="email_footer">Email address</label>
+                    <input type="email" class="form-control" id="email_footer" placeholder="example@email.com">
+                    <button class="btn btn-primary" style="background-color: #8B4513; color: white; border: none" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between pt-3 mt-4 border-top">
+            <span>&copy; 2026 Common Page.</span>
+            <div class="d-flex gap-3">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <div class="cart-heading">
+            <h2 id="cartTitle">Your Shopping Cart</h2>
+            <button type="button" id="closeCart" class="cart-close" aria-label="Close cart">×</button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <p class="cart-empty">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-total">
+            <span>Total:</span>
+            <strong id="cartTotal">$0.00</strong>
+        </div>
+
+        <div class="cart-actions">
+            <button type="button" id="continueShopping">Continue Shopping</button>
+            <button type="button" id="clearCart">Clear Cart</button>
+        </div>
+
+        <p class="cart-note">Thank you for shopping with Common Page!</p>
+    </div>
+</div>
+
+<div class="cart-toast" id="cartToast" role="status" aria-live="polite"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const cartKey = "commonPageCart";
+    const cartButton = document.getElementById("cartButton");
+    const cartCount = document.getElementById("cartCount");
+    const cartOverlay = document.getElementById("cartOverlay");
+    const cartItems = document.getElementById("cartItems");
+    const cartTotal = document.getElementById("cartTotal");
+    const closeCart = document.getElementById("closeCart");
+    const continueShopping = document.getElementById("continueShopping");
+    const clearCart = document.getElementById("clearCart");
+    const cartToast = document.getElementById("cartToast");
+
+    let cart = [];
+
+    try {
+        cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+    } catch {
+        cart = [];
+    }
+
+    function saveCart() {
+        localStorage.setItem(cartKey, JSON.stringify(cart));
+    }
+
+    function money(value) {
+        return "$" + value.toFixed(2);
+    }
+
+    function escapeHTML(value) {
+        return String(value).replace(/[&<>"']/g, character => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        })[character]);
+    }
+
+    function renderCart() {
+        const quantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+        const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+
+        cartCount.textContent = quantity;
+        cartTotal.textContent = money(total);
+
+        if (!cart.length) {
+            cartItems.innerHTML = '<p class="cart-empty">Your cart is empty. Find something you love!</p>';
+            return;
+        }
+
+        cartItems.innerHTML = cart.map(item => `
+            <div class="cart-line">
+                <img class="cart-product-image" src="${escapeHTML(item.image)}" alt="${escapeHTML(item.name)}">
+                <div class="cart-product-info">
+                    <p class="cart-product-name">${escapeHTML(item.name)}</p>
+                    <p class="cart-product-price">${money(item.price)}</p>
+                    <div class="cart-quantity">
+                        <button type="button" data-action="decrease" data-name="${escapeHTML(item.name)}" aria-label="Decrease quantity">−</button>
+                        <span>${item.quantity}</span>
+                        <button type="button" data-action="increase" data-name="${escapeHTML(item.name)}" aria-label="Increase quantity">+</button>
+                    </div>
+                    <button class="cart-remove" type="button" data-action="remove" data-name="${escapeHTML(item.name)}">Remove</button>
+                </div>
+            </div>
+        `).join("");
+    }
+
+    function openCart() {
+        cartOverlay.classList.add("active");
+        cartOverlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+    }
+
+    function hideCart() {
+        cartOverlay.classList.remove("active");
+        cartOverlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+    }
+
+    function toast(message) {
+        cartToast.textContent = message;
+        cartToast.classList.add("show");
+        window.setTimeout(() => cartToast.classList.remove("show"), 2000);
+    }
+
+    document.querySelectorAll(".add-product-button").forEach(button => {
+        button.addEventListener("click", () => {
+            const card = button.closest(".product-card");
+            const nameElement = card?.querySelector(".product-info h3");
+            const priceElement = card?.querySelector(".product-info h5");
+            const imageElement = card?.querySelector(".product-image-container img");
+
+            if (!card || !nameElement || !priceElement || !imageElement) {
+                toast("Product information is missing.");
+                return;
+            }
+
+            const name = nameElement.textContent.trim();
+            const price = Number(priceElement.textContent.replace(/[^0-9.]/g, ""));
+
+            if (!name || !Number.isFinite(price)) {
+                toast("Product information is missing.");
+                return;
+            }
+
+            const existing = cart.find(item => item.name === name);
+
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                cart.push({
+                    name,
+                    price,
+                    image: imageElement.getAttribute("src"),
+                    quantity: 1
+                });
+            }
+
+            saveCart();
+            renderCart();
+            toast(name + " added to your cart.");
+
+            const originalText = button.textContent;
+            button.textContent = "Added ✓";
+            window.setTimeout(() => button.textContent = originalText, 1200);
+        });
+    });
+
+    cartItems.addEventListener("click", event => {
+        const button = event.target.closest("button[data-action]");
+        if (!button) return;
+
+        const item = cart.find(product => product.name === button.dataset.name);
+        if (!item) return;
+
+        if (button.dataset.action === "increase") {
+            item.quantity += 1;
+        } else if (button.dataset.action === "decrease") {
+            item.quantity -= 1;
+            if (item.quantity <= 0) {
+                cart = cart.filter(product => product.name !== item.name);
+            }
+        } else if (button.dataset.action === "remove") {
+            cart = cart.filter(product => product.name !== item.name);
+        }
+
+        saveCart();
+        renderCart();
+    });
+
+    cartButton.addEventListener("click", openCart);
+    closeCart.addEventListener("click", hideCart);
+    continueShopping.addEventListener("click", hideCart);
+
+    clearCart.addEventListener("click", () => {
+        cart = [];
+        saveCart();
+        renderCart();
+        toast("Your cart has been cleared.");
+    });
+
+    cartOverlay.addEventListener("click", event => {
+        if (event.target === cartOverlay) hideCart();
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") hideCart();
+    });
+
+    renderCart();
+});
+</script>
+
+</body>
+</html>

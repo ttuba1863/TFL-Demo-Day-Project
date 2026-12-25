@@ -1,0 +1,157 @@
+
+body {
+    background-color: #eee1c9;
+    font-family: "DM Sans";
+    color: black;
+}
+
+.navbar{
+    background-color: #e8d1a7;
+    text-transform: uppercase;
+    padding-left: 10px;
+    font-family: "DM Sans";
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+}         
+.navbar-brand{
+    font-weight: bold;
+}
+.navbar-nav{
+    margin-left: auto;
+    margin-right:auto;
+}
+.nav-link:hover{
+    font-weight: bold;
+    border: 2px solid  #F4D58D;
+    background-color: #e0a06b;
+}
+
+.about-title{
+    background-color: #e8d1a7;
+    border: 2px solid #F4D58D;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.about-title h1{
+    color: black;
+    font-weight: bold;
+}
+
+.about-title p{
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+
+.about-text h2,
+.about-text h3{
+    color: black;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.about-text p{
+    line-height: 1.7;
+}
+
+.mission-statement{
+    font-size: 22px;
+    font-style: italic;
+    color: black;
+}
+
+
+.about-img{
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+    border: 6px solid #dfc697;
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+}
+
+.product-row{
+    margin-bottom: 40px;
+}
+
+
+/* buttons */
+.about-button,
+.about-button-light{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 14px 30px;
+    margin-top: 15px;
+    border: 2px solid black;
+    transition: 0.2s ease;
+}
+
+.about-button:hover,
+.about-button-light:hover{
+    background-color: #e0a06b;
+    color: black;
+}
+/* contact link */
+hr{
+    margin-top: -50px;
+    margin-bottom: 70px;
+    border: 2px solid black;
+}
+.about-contact h2{
+    color: black;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.about-contact{
+    margin-top: -60px;
+    text-align: center;
+}
+
+.about-text p{
+    font-size: 20px;
+}
+
+/* footer */
+footer{
+    font-family: "DM Sans";
+    background-color: #e8d1a7;
+    color: black;
+}
+
+.gloock-regular {
+  font-family: "Gloock", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+    height: 400px;
+    width: 100%;
+    background-image: url("images/about us/aboutmehead.jpg"); 
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    font-family: "DM Sans" ;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #040201;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 14px 30px;
+    transition: 0.2s ease;
+}

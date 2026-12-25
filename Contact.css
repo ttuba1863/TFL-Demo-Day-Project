@@ -1,0 +1,89 @@
+*{
+    font-family: "DM Sans", "sans-serif";
+}
+
+body{
+    background-color: #f5ebdb; 
+    text-align: center;
+    margin: 0;
+}
+
+box{
+border: 100px solid #943030;
+  
+}
+
+h2{
+ background-color: rgb(129, 107, 82); 
+ color: white;
+ font-weight: bold;
+ text-align: center;;
+}
+
+h3{
+color: rgb(17, 17, 17);
+}
+ 
+
+p{
+    font-weight:bolder;
+    
+}
+
+svg{
+    color: rgb(69, 50, 10);
+}
+
+.navbar{
+    background-color: #e8d1a7;
+    text-transform: uppercase; 
+    padding-left: 10px;
+    font-family: "DM Sans";
+    z-index: 1000;
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+
+}  
+.navbar-brand{
+    font-family: "DM Sans";
+    font-weight: bold;
+}
+.navbar-nav{
+    margin-left: auto;
+    margin-right:auto;
+}
+.nav-link:hover{
+    font-weight: bold;
+    border: 2px solid  #F4D58D; 
+    background-color: #e0a06b;
+}
+
+.gloock-regular {
+  font-family: "Gloock", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+    height: 300px;
+    width: 100%;
+    background-image: url("cozy-book-nook-stockcake.jpg"); //will change img l8r
+    background-position: top;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    font-family: "DM Sans" ;
+}
+
+footer{
+    font-family: "DM Sans";
+    background-color: #e8d1a7;
+    color: black;
+    width: 100%; 
+}
+
+button{
+    color: #e0a06b;
+}

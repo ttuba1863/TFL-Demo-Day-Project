@@ -1,0 +1,169 @@
+body {
+    background-color: #eee1c9;
+    font-family: "DM Sans";
+}
+
+h2 {
+    color: #59190c;
+    font-weight: bold;
+ 
+}
+
+.subtitles {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.navbar {
+    background-color: #e8d1a7;
+    text-transform: uppercase;
+    font-family: "DM Sans";
+    z-index: 1000;
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.navbar-nav {
+    margin-left: auto;
+}
+
+.nav-link:hover {
+    font-weight: bold;
+    border: 2px solid #F4D58D;
+    background-color: #e0a06b;
+}
+
+#benefitsheader {
+    height: 300px;
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),url("images/home/journaling.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.page-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 6px solid #e8d1a7;
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+}
+
+.benefit-card {
+    height: 100%;
+    background-color: #f5ebdb;
+    border: 2px solid #F4D58D;
+    padding: 25px;
+    position: relative;
+    transition: 0.2s ease;
+    filter: drop-shadow(5px 5px 8px rgba(96, 56, 3, 0.6));
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 30, 38, 0.12);
+    border-color: #e0a06b;
+}
+
+.benefit-card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #59190c;
+    margin-top: 25px;
+}
+
+.benefit-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    background-color: #59190c;
+    color: white;
+    font-weight: bold;
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+}
+
+summary {
+    font-weight: bold;
+    color: #8D0801;
+    cursor: pointer;
+}
+
+.research-section .benefit-card h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.source-line a {
+    color: #8D0801;
+    font-weight: bold;
+}
+
+
+#quoteblock {
+    background-color: #59190c;
+    color: white;
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    padding: 30px;
+}
+
+ol li {
+    margin-bottom: 15px;
+}
+
+ol strong {
+    color: #59190c;
+}
+
+#prompts {
+    background-color: #f5ebdb;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #59190c;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 14px 30px;
+    transition: 0.2s ease;
+}
+
+.shop-button:hover {
+    background-color: #8D0801;
+    color: white;
+}
+
+footer{
+    font-family: "DM Sans";
+    background-color: #e8d1a7;
+    color: black;
+    border: 5px solid #cb9738;
+}
+
+.gloock-regular {
+  font-family: "Gloock", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
